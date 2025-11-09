@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/708bcd2a3d.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Цветочный бутик "НЕЖНОСТЬ"</title>
+</head>
+
+<body>
+
+    <div class="front-page" id="top">
+        <header>
+            <a href="#" class="logo">НЕЖНОСТЬ</a>
+            <nav>
+                <a href="#about-us">Наша миссия</a>
+                <a href="#shop-item">Каталог</a>
+                <a href="#connect">Контакты</a>
+            </nav>
+            <div class="site-search">
+                <input type="search" id="search-input">
+                <button type="button" id="search-btn" class="fa fa-search"></i>
+              </div>
+        </header>
+        <div class="wrapper">
+            <section class="banner">
+                <h1 class="banner__title">ЦВЕТЫ</h1>
+                <p class="banner__description text">КОТОРЫЕ ДЕЛАЮТ ВАС СЧАСТЛИВЫМИ</p>
+                <a href="#shop-item" class="book">ПЕРЕЙТИ В КАТАЛОГ</a>
+            </section>
+        </div>
+    </div>
+    <main>
+
+        <section class="about-us" id="about-us">
+            <div class="wrapper">
+                <h2>НАША МИССИЯ</h2>
+                <p class="about-us__description">Мы работаем для того, чтобы каждый комплимент, признание в любви или праздник были уникальными и незабываемыми</p>
+            </div>
+        </section>
+
+        <section class="catalog" id="shop-item">
+            <div class="wrapper">
+                <h2 class="title">КАТАЛОГ</h2>
+                <div class="flex-conteiner">
+                </div>
+            </div>
+            <p id="nothing-found"></p>
+        </section>
+        
+    </main>
+    <footer class="footer" id="connect">
+        <div class="wrapper">
+            <h2>СВЯЖИТЕСЬ С НАМИ</h2>
+            <a href="tel:+11234567890" class="contacts">+1 123 456 78 90</a>
+            <p>Мы открыты ежедневно в 10:00 - 22:00</p>
+            <div class="social">
+                <a href=https://www.facebook.com/ >
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.twitter.com/">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <a href="#top" class="back-to-top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </a>
+    <template id="item-template" >
+        <article class="card "> 
+        <div class="card-image">
+            <img src="">
+        </div>
+        <div class="card-description">
+           <h3 class="card-title"></h3>
+           <p class="card-text"></p>
+           <span class="price"></span>
+        </div>
+      <a href="#" class="button-black"></a>
+        </article>
+  </template>
+    <script src="script.js"></script> 
+</body>
+
+</html>
